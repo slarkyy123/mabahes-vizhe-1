@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دانشگاه آزاد | ثبت‌نام</title>
+    <meta name="description" content="فرم ثبت‌نام دانشجوی جدید دانشگاه آزاد اسلامی واحد بیرجند.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">آ</span>
+                <span>
+                    <strong>دانشگاه آزاد اسلامی</strong>
+                    <span class="small">واحد بیرجند</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="ناوبری اصلی">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="register.html" class="active">ثبت‌نام دانشجو</a>
+                <a href="about.html">درباره ما</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="wrap">
+            <p class="eyebrow">پذیرش نیمسال جدید</p>
+            <h1>فرم ثبت‌نام دانشجوی جدید</h1>
+            <p class="lead">لطفاً همه‌ی موارد را کامل کنید.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="section" style="padding-top:0;">
+            <div class="wrap form-layout">
+
+                <form class="panel" action="#" method="post" enctype="multipart/form-data">
+                    <div class="note">
+                        <span>ℹ️</span>
+                        <span><strong>تکمیل همه بخش‌های فرم الزامی است؛ پس از ارسال، کارشناس پذیرش با شما تماس می‌گیرد.</strong></span>
+                    </div>
+
+                    <fieldset>
+                        <legend>مشخصات فردی</legend>
+
+                        <div class="grid-2">
+                            <div class="field">
+                                <label for="firstname">نام <span class="req">*</span></label>
+                                <input type="text" id="firstname" name="firstname" placeholder="نام" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="lastname">نام خانوادگی <span class="req">*</span></label>
+                                <input type="text" id="lastname" name="lastname" placeholder="نام خانوادگی" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="nationalcode">کد ملی <span class="req">*</span></label>
+                                <input type="text" id="nationalcode" name="nationalcode"
+                                       inputmode="numeric" pattern="[0-9]{10}" maxlength="10"
+                                       title="کد ملی باید ۱۰ رقم باشد (با اعداد انگلیسی)"
+                                       placeholder="0012345678" dir="ltr" required>
+                                <span class="hint">۱۰ رقم با اعداد انگلیسی</span>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">شماره تلفن همراه <span class="req">*</span></label>
+                                <input type="tel" id="phone" name="phone"
+                                       pattern="09[0-9]{9}" maxlength="11"
+                                       title="شماره باید ۱۱ رقم باشد و با 09 شروع شود (با اعداد انگلیسی)"
+                                       placeholder="09123456789" dir="ltr" required>
+                                <span class="hint">مثال: ۰۹۱۲۳۴۵۶۷۸۹</span>
+                            </div>
+
+                            <div class="field">
+                                <label for="birthdate">تاریخ تولد <span class="req">*</span></label>
+                                <input type="date" id="birthdate" name="birthdate" required>
+                            </div>
+
+                            <div class="field">
+                                <span class="label">جنسیت <span class="req">*</span></span>
+                                <div class="radio">
+                                    <label><input type="radio" name="gender" value="female" required> زن</label>
+                                    <label><input type="radio" name="gender" value="male"> مرد</label>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>اطلاعات تحصیلی</legend>
+
+                        <div class="field">
+                            <label for="major">رشته مورد علاقه <span class="req">*</span></label>
+                            <select id="major" name="major" required>
+                                <option value="">انتخاب کنید</option>
+                                <option value="computer">مهندسی کامپیوتر</option>
+                                <option value="electrical">مهندسی برق</option>
+                                <option value="civil">مهندسی عمران</option>
+                                <option value="accounting">حسابداری</option>
+                                <option value="management">مدیریت</option>
+                                <option value="psychology">روان‌شناسی</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="diploma">بارگذاری مدرک دیپلم (تصویر یا PDF) <span class="req">*</span></label>
+                            <div class="file-box">
+                                <input type="file" id="diploma" name="diploma"
+                                       accept=".jpg,.jpeg,.png,.pdf" required>
+                                <span class="hint">فرمت‌های مجاز: JPG، PNG، PDF</span>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">ثبت‌نام</button>
+                        <button type="reset" class="btn btn-muted">پاک کردن فرم</button>
+                    </div>
+                </form>
+
+                <aside class="panel">
+                    <h2>راهنمای تکمیل فرم</h2>
+                    <ul class="step-list">
+                        <li>
+                            <span class="num">۱</span>
+                            <span><strong>مشخصات فردی</strong> نام، نام خانوادگی، کد ملی، تلفن، تاریخ تولد و جنسیت.</span>
+                        </li>
+                        <li>
+                            <span class="num">۲</span>
+                            <span><strong>رشته مورد علاقه</strong> یکی از رشته‌های فهرست را انتخاب کنید.</span>
+                        </li>
+                        <li>
+                            <span class="num">۳</span>
+                            <span><strong>مدرک دیپلم</strong> تصویر یا فایل PDF مدرک را بارگذاری کنید.</span>
+                        </li>
+                    </ul>
+                    <p style="margin-top:22px;">
+                        <a href="index.html" class="btn btn-outline">بازگشت به صفحه اصلی</a>
+                    </p>
+                </aside>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <h3>دانشگاه آزاد اسلامی واحد بیرجند</h3>
+                <p>بیرجند، انتهای بولوار آیت‌الله غفاری، میدان دانشگاه آزاد اسلامی.</p>
+                <p>تلفن: ۰۵۶–۳۱۳۱۰۰۰۰</p>
+            </div>
+            <div>
+                <h3>دسترسی سریع</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">صفحه اصلی</a></li>
+                    <li><a href="register.html">ثبت‌نام دانشجو</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>پذیرش</h3>
+                <p>ثبت‌نام دانشجوی جدید برای نیمسال اول سال تحصیلی ۱۴۰۵ در حال انجام است.</p>
+            </div>
+        </div>
+        <div class="wrap footer-bottom">
+© ۱۴۰۵ دانشگاه آزاد اسلامی واحد بیرجند — همه حقوق محفوظ است.
+        </div>
+    </footer>
+
+</body>
+</html>
